@@ -1,0 +1,1 @@
+# autocode-sdk\n\n**AutoCode SDK: AI Testing Tool - Python SDK interfacing with the Claude 3.5 API to provide AI-assisted unit test generation.**\n\n## Tech Stack\n- Python\n- Claude 3.5 API\n- AWS Lambda\n- Pytest\n
